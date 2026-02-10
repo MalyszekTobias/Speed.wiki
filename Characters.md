@@ -1,0 +1,1 @@
+Currently, the game features 3 playable characters (4 counting the debugger).
